@@ -1,0 +1,13 @@
+# Dataset (add locally; check redistribution permissions first)
+data/*.csv
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Environments and OS files
+.venv/
+venv/
+.DS_Store
+Thumbs.db
